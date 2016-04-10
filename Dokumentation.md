@@ -1,0 +1,1 @@
+Hier mal der Versuch, die Dokumentation über das Wiki-Tool von GitHub anzulegen.
